@@ -71,12 +71,66 @@ nav a:hover {
   line-height: 1.7;
 }
 
+.featured-dish {
+  display: grid;
+  gap: 16px;
+  padding: 28px;
+  background-color: #fff;
+  border: 1px solid #e8dfd3;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgb(70 45 20 / 12%);
+}
+
+.featured-dish h2 {
+  margin: 0;
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 28px;
+}
+
+.dish-grid .featured-dish {
+  height: 100%;
+  grid-template-rows: auto auto 1fr;
+}
+
+.dish-grid .dish-image {
+  width: 100%;
+  height: 300px;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.dish-image {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  background-color: #f7f2e8;
+  border-radius: 8px;
+}
+
+.travel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.9fr);
+  align-items: stretch;
+  gap: 28px;
+}
+
 .feature-image {
   display: block;
   width: 100%;
-  height: 360px;
+  aspect-ratio: 16 / 10;
+  height: 100%;
+  min-height: 250px;
   object-fit: cover;
+  object-position: center;
   border-radius: 8px;
+  background-color: #e8dfd3;
 }
 
 @media (max-width: 650px) {
@@ -96,6 +150,30 @@ nav a:hover {
 
   .content-card {
     gap: 18px;
+  }
+
+  .featured-dish {
+    padding: 20px;
+  }
+
+  .dish-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .dish-grid .dish-image {
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .travel-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feature-image {
+    height: auto;
+    min-height: 0;
   }
 
   .text-box {
