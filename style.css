@@ -121,6 +121,38 @@ nav a:hover {
   gap: 28px;
 }
 
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+.Location {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  gap: 16px;
+  padding: 28px;
+  background-color: #fff;
+  border: 1px solid #e8dfd3;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgb(70 45 20 / 12%);
+}
+
+.Location h2 {
+  margin: 0;
+}
+
+.location-image {
+  display: block;
+  width: 100%;
+  max-width: 540px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  background-color: #f7f2e8;
+}
+
 .feature-image {
   display: block;
   width: 100%;
@@ -169,6 +201,18 @@ nav a:hover {
   .travel-grid {
     grid-template-columns: 1fr;
     gap: 18px;
+  }
+
+  .location-grid {
+    gap: 150%;
+  }
+
+  .Location {
+    padding: 20px;
+  }
+
+  .location-image {
+    height: 270px;
   }
 
   .feature-image {
